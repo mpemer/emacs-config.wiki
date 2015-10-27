@@ -1,1 +1,3 @@
 Welcome to the emacs-config wiki!
+
+Here's a test of a local edit.
