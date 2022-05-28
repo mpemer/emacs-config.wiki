@@ -3,9 +3,9 @@ Welcome to the emacs-config wiki!
 
 Here's a test of a local edit. Ain't it grand?
 
-=Link: [[ORGTEST.org][ORGTEST]]=
+=Link: [[./ORGTEST.org][ORGTEST]]=
 
-Link: [[ORGTEST.org][ORGTEST]]
+Link: [[./ORGTEST.org][ORGTEST]]
 
 =Link: [[][ORGTEST]]=
 
@@ -17,3 +17,5 @@ Link: [[ORGTEST]]
 
 [[http://google.com][external]], [[][Wiki Link]],
 [[/img/logo.png]], [[#section-heading][to heading]]
+
+
