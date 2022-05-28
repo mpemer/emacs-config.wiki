@@ -7,6 +7,10 @@ Here's a test of a local edit. Ain't it grand?
 
 Link: [[./ORGTEST.org][ORGTEST]]
 
+=Link: [[./ORGTEST][ORGTEST]]=
+
+Link: [[./ORGTEST][ORGTEST]]
+
 =Link: [[][ORGTEST]]=
 
 Link: [[][ORGTEST]]
