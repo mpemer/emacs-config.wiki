@@ -1,1 +1,4 @@
 sidebar...
+
+Edit made to the sidebar goes here.
+1. one
