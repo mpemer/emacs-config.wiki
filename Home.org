@@ -11,6 +11,7 @@ Link: [[./ORGTEST.org][ORGTEST]]
 
 Link: [[./ORGTEST][ORGTEST]]
 
+Link: [[./ORGTEST2][ORGTEST2]]
 =Link: [[][ORGTEST]]=
 
 Link: [[][ORGTEST]]
